@@ -1,24 +1,27 @@
-# HWP Calculator
+<div align="center">
 
-<img width="1920" height="960" alt="hwp BG" src="https://github.com/user-attachments/assets/fa07c3d4-30e2-457b-8356-49916e7606b5" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hero-light-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-dark-still.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
+  <img src="assets/hero-dark.webp" alt="HWP Calculator. Hardware Points, at a glance. Example: GeForce RTX 5090, 1255 HWP from 43 benchmarks." width="100%">
+</picture>
 
-a Windows 11 desktop app for calculating HWBOT Hardware Points (HWP) across benchmarks.
+<p>A Windows app that calculates HWBOT Hardware Points across benchmarks.</p>
 
-<img width="1124" height="780" alt="hwp dark light" src="https://github.com/user-attachments/assets/56dd1f1a-aa42-455a-b5f4-a14c1ef6cb27" />
+<img src="https://github.com/user-attachments/assets/56dd1f1a-aa42-455a-b5f4-a14c1ef6cb27" alt="HWP Calculator in dark and light mode" width="80%">
 
-built with WinUI 3 + Windows App SDK on .NET 8.
+</div>
 
-## features
-- paste any HWBOT hardware URL and instantly see grouped HWP values
-- filter by cooling method and HWP range
-- expand benchmark groups to view individual submissions
-- export results to CSV
+### Features
 
-## requirements
-- Windows 10 1809 or later (Windows 11 recommended)
+- **Paste a link.** Any HWBOT hardware URL shows its HWP values, grouped.
+- **Narrow it down.** Filter by cooling method and HWP range.
+- **Look closer.** Expand a benchmark group to see each submission.
+- **Take it with you.** Export the results to CSV.
 
-## building
-not planned yet
+### Requirements
 
-## credits
-built by [@hxntxihero](https://github.com/hxntxihero)
+Windows 10 version 1809 or later. Windows 11 is recommended.
+
+Built with WinUI 3 and the Windows App SDK on .NET 8.
